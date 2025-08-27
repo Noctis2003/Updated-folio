@@ -13,8 +13,8 @@ const ClickableIcon = props => {
 const IconsData = [
   { href: "https://github.com/hktitof", Icon: GithubIcon },
   { href: "https://www.linkedin.com/in/abdellatif-anaflous/", Icon: LinkedinIcon },
-  { href: "https://www.instagram.com/titof_abdo/", Icon: InstagramIcon },
-  { href: "https://www.youtube.com/@abdellatif_anaflous", Icon: YoutubeIcon },
+  { href: "https://www.instagram.com/manjot._.singh5/", Icon: InstagramIcon },
+  
 ];
 
 export default function Fotter(props: { githubUrl: string; hideSocialsInDesktop: boolean }) {
