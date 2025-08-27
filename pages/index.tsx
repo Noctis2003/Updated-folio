@@ -107,9 +107,9 @@ export default function Home() {
 
   console.log("website is rendering...");
   const meta = {
-    title: "Abdellatif Anaflous - Lead Full Stack Software Engineer",
-    description: `I've been working on Software development for more than 7 years. Get in touch with me to know more.`,
-    image: "/titofCercle.png",
+    title: "Manjot Singh-Developer",
+    description: `I make cool stuff`,
+    image: "/img/Portfolio-portrait.jpg",
     type: "website",
   };
   const isProd = process.env.NODE_ENV === "production";
@@ -120,10 +120,10 @@ export default function Home() {
         <title>{meta.title}</title>
         <meta name="robots" content="follow, index" />
         <meta content={meta.description} name="description" />
-        <meta property="og:url" content={`https://anaflous.com`} />
-        <link rel="canonical" href={`https://anaflous.com`} />
+        <meta property="og:url" content={`https://manjot.site`} />
+        <link rel="canonical" href={`https://manjot.site`} />
         <meta property="og:type" content={meta.type} />
-        <meta property="og:site_name" content="Manu Arora" />
+        <meta property="og:site_name" content="Manjot Singh" />
         <meta property="og:description" content={meta.description} />
         <meta property="og:title" content={meta.title} />
         <meta property="og:image" content={meta.image} />
@@ -146,7 +146,7 @@ export default function Home() {
           {context.sharedState.finishedLoading ? <SomethingIveBuilt /> : <></>}
           {context.sharedState.finishedLoading ? <GetInTouch /> : <></>}
           {context.sharedState.finishedLoading ? (
-            <Footer githubUrl={"https://github.com/hktitof/my-website"} hideSocialsInDesktop={true} />
+            <Footer githubUrl={"https://github.com/Noctis2003/Updated-folio"} hideSocialsInDesktop={true} />
           ) : (
             <></>
           )}
