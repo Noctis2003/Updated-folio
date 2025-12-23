@@ -11,8 +11,8 @@ const ClickableIcon = props => {
   );
 };
 const IconsData = [
-  { href: "https://github.com/hktitof", Icon: GithubIcon },
-  { href: "https://www.linkedin.com/in/abdellatif-anaflous/", Icon: LinkedinIcon },
+  { href: "https://github.com/noctis2003", Icon: GithubIcon },
+  { href: "https://www.linkedin.com/in/manjot-singh-1571b325b?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app/", Icon: LinkedinIcon },
   { href: "https://www.instagram.com/manjot._.singh5/", Icon: InstagramIcon },
   
 ];
